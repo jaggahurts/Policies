@@ -64,3 +64,7 @@ at this address.
 ## Contact
 
 WordWeave - <https://github.com/jaggahurts>
+
+---
+
+© 2026 WordWeave. All rights reserved.
