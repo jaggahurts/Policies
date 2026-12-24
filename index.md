@@ -1,8 +1,9 @@
 # WordWeave Privacy Policy
 
-_Last updated: 2026-12-23_
+_Last updated: 2026-12-24_
 
-WordWeave is a word game made by WordWeave ("we", "us"). You can reach us at
+WordWeave (shown as "Weave" on your home screen) is a word game made by
+WordWeave ("we", "us"). You can reach us at
 <https://github.com/jaggahurts>.
 
 We designed WordWeave to keep your data on your device. This policy explains
@@ -21,17 +22,20 @@ We never receive any of this.
 
 ## Advertising
 
-WordWeave shows optional rewarded ads (for example, when you choose to retry a
-level). Ads are served by Google AdMob. To provide and measure ads, the Google
-Mobile Ads SDK may collect and share:
+Hints are the only feature that can show an ad. WordWeave shows an optional
+rewarded ad when you choose to use a hint. Retrying or restarting a level is
+always free and never shows an ad.
+
+Ads are served by Google AdMob. To provide and measure ads, the Google Mobile
+Ads SDK may collect and share:
 
 - your device's advertising ID and similar device identifiers;
 - approximate location (derived from your IP address);
 - ad interactions (views, clicks) and diagnostics.
 
 We request **non-personalised ads**, set the **maximum ad content rating to G**,
-and treat the app as **child-directed** for ad serving. We do not sell your data,
-and we have no analytics or crash-reporting SDKs.
+and treat the app as **child-directed** for ad serving. We do not sell your
+data, and we have no analytics or crash-reporting SDKs.
 
 Google's handling of this data is described in Google's Privacy Policy
 (<https://policies.google.com/privacy>) and in how Google uses data from apps
@@ -40,7 +44,7 @@ that use its services
 
 Where the law requires it (for example, in the European Economic Area or the
 United Kingdom), you will be asked for consent before ads are requested, and you
-can change or withdraw that choice from the app's privacy options.
+can change or withdraw that choice from the app's privacy options in Settings.
 
 ## Children
 
@@ -51,10 +55,10 @@ requested in a child-directed, non-personalised way.
 ## Your choices
 
 - You can clear the app's local data at any time in Android Settings.
-- Where required, you can change your ad consent choice in the app's privacy
-  options.
-- You can play offline; if no ad is available, the game lets you continue for
-  free.
+- Where required, you can change or withdraw your ad consent choice in the
+  app's privacy options in Settings.
+- You can play offline; if no ad is available, the hint is still shown so you
+  can keep playing.
 
 ## Changes
 
