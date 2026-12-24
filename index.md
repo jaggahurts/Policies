@@ -1,17 +1,17 @@
-# WordWeave Privacy Policy
+# Word Coach Privacy Policy
 
 _Last updated: 2026-12-24_
 
-WordWeave (shown as "Weave" on your home screen) is a word game made by
-WordWeave ("we", "us"). You can reach us at
+Word Coach (listed as "Word Coach: Vocab Duel" on Google Play) is a vocabulary
+word game made by Word Coach ("we", "us"). You can reach us at
 <https://github.com/jaggahurts>.
 
-We designed WordWeave to keep your data on your device. This policy explains
+We designed Word Coach to keep your data on your device. This policy explains
 the one exception: advertising.
 
 ## What stays on your device
 
-WordWeave has no accounts and no server of ours. These are stored only on your
+Word Coach has no accounts and no server of ours. These are stored only on your
 device, and are deleted when you clear the app's data or uninstall it:
 
 - your settings (sound, haptics, reduce motion);
@@ -22,7 +22,7 @@ We never receive any of this.
 
 ## Advertising
 
-Hints are the only feature that can show an ad. WordWeave shows an optional
+Hints are the only feature that can show an ad. Word Coach shows an optional
 rewarded ad when you choose to use a hint. Retrying or restarting a level is
 always free and never shows an ad.
 
@@ -48,7 +48,7 @@ can change or withdraw that choice from the app's privacy options in Settings.
 
 ## Children
 
-WordWeave is not directed to children under 13. Its content is family-friendly,
+Word Coach is not directed to children under 13. Its content is family-friendly,
 and we do not knowingly collect personal information from children. Ads are
 requested in a child-directed, non-personalised way.
 
@@ -67,8 +67,8 @@ at this address.
 
 ## Contact
 
-WordWeave - <https://github.com/jaggahurts>
+Word Coach - <https://github.com/jaggahurts>
 
 ---
 
-© 2026 WordWeave. All rights reserved.
+© 2026 Word Coach. All rights reserved.
