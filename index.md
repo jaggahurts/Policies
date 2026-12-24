@@ -1,18 +1,18 @@
-# Word Coach Privacy Policy
+# Word Duel: Vocab Coach Privacy Policy
 
 _Last updated: 2026-12-24_
 
-Word Coach (listed as "Word Coach: Vocab Duel" on Google Play) is a vocabulary
-word game made by Word Coach ("we", "us"). You can reach us at
-<https://github.com/jaggahurts>.
+Word Duel: Vocab Coach is a vocabulary word game made by Word Duel: Vocab Coach
+("we", "us"). You can reach us at <https://github.com/jaggahurts>.
 
-We designed Word Coach to keep your data on your device. This policy explains
-the one exception: advertising.
+We designed Word Duel: Vocab Coach to keep your data on your device. This
+policy explains the one exception: advertising.
 
 ## What stays on your device
 
-Word Coach has no accounts and no server of ours. These are stored only on your
-device, and are deleted when you clear the app's data or uninstall it:
+Word Duel: Vocab Coach has no accounts and no server of ours. These are stored
+only on your device, and are deleted when you clear the app's data or uninstall
+it:
 
 - your settings (sound, haptics, reduce motion);
 - your current level and in-progress game;
@@ -22,9 +22,9 @@ We never receive any of this.
 
 ## Advertising
 
-Hints are the only feature that can show an ad. Word Coach shows an optional
-rewarded ad when you choose to use a hint. Retrying or restarting a level is
-always free and never shows an ad.
+Hints are the only feature that can show an ad. Word Duel: Vocab Coach shows an
+optional rewarded ad when you choose to use a hint. Retrying or restarting a
+level is always free and never shows an ad.
 
 Ads are served by Google AdMob. To provide and measure ads, the Google Mobile
 Ads SDK may collect and share:
@@ -48,9 +48,9 @@ can change or withdraw that choice from the app's privacy options in Settings.
 
 ## Children
 
-Word Coach is not directed to children under 13. Its content is family-friendly,
-and we do not knowingly collect personal information from children. Ads are
-requested in a child-directed, non-personalised way.
+Word Duel: Vocab Coach is not directed to children under 13. Its content is
+family-friendly, and we do not knowingly collect personal information from
+children. Ads are requested in a child-directed, non-personalised way.
 
 ## Your choices
 
@@ -67,8 +67,8 @@ at this address.
 
 ## Contact
 
-Word Coach - <https://github.com/jaggahurts>
+Word Duel: Vocab Coach - <https://github.com/jaggahurts>
 
 ---
 
-© 2026 Word Coach. All rights reserved.
+© 2026 Word Duel: Vocab Coach. All rights reserved.
